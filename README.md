@@ -48,7 +48,7 @@ Stores booking information.
 
 ## SQL Queries Explanation
 
-All the queries are available in [queries.sql](https://github.com/rakibulhasanroki/b6a3/queries.sql)
+All the queries are available in [queries.sql](https://github.com/rakibulhasanroki/b6a3/blob/main/queries.sql)
 
 ### Query 1: INNER JOIN
 
